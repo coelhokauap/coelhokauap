@@ -24,7 +24,7 @@ I'm `Kauã`, an `18-year-old` `developer` from `Brazil`. I enjoy exploring how t
 `Programming Logic` `Design Thinking` `Responsive Design` `Software Project Management` `Digital Accessibility` `SEO` `Data Science` `AI Prompting` `Internet Fundamentals` `TCP/IP` `DNS`
 
 • 💬 Languages:                
-`Portuguese (Native)` `Advanced English (B2 – Cambridge)`
+`Portuguese (Native)` `Advanced English (B2 | Cambridge)`
 
 ---
 
