@@ -29,14 +29,9 @@ I'm `Kauã`, an `19-year-old` `developer` from `Brazil`. I enjoy exploring how t
 ---
 
 • Programming:                         
-`HTML5` `CSS3` `JavaScript` `Node.js` `Python` `C` `React`
+`Swift` `JavaScript` `Node.js` `React` `HTML5` `CSS3` `Python` `C` `Git` `GitHub` `Visual Studio Code`
 
-![Programming](https://skillicons.dev/icons?i=html,css,javascript,nodejs,py,c,react&theme=light&perline=10)
-
-• Tools:                           
-`Git` `GitHub` `Visual Studio Code` `Microsoft Office` `Google Workspace`
-
-![Tools](https://skillicons.dev/icons?i=git,github,vscode&theme=light&perline=4)
+![Programming](https://skillicons.dev/icons?i=swift,javascript,nodejs,react,html,css,py,c,git,github,vscode&theme=light&perline=15)
 
 • Design:                              
 `Web Design` `UX/UI` `Figma` `Canva`
