@@ -38,11 +38,6 @@ I'm `Kauã`, an `19-year-old` `developer` from `Brazil`. I enjoy exploring how t
 
 ![Tools](https://skillicons.dev/icons?i=git,github,vscode&theme=light&perline=4)
 
-• Technologies:                                       
-`Hardware` `Internet of Things (IoT)` `Arduino` `Robotics`
-
-![Technologies](https://skillicons.dev/icons?i=arduino&theme=light&perline=4)
-
 • Design:                              
 `Web Design` `UX/UI` `Figma` `Canva`
 
