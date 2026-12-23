@@ -20,20 +20,13 @@ I'm `Kauã`, an `19-year-old` `developer` from `Brazil`. I enjoy exploring how t
 
 ---
 
-• ⚙️ Knowledge:                    
-`Programming Logic` `Design Thinking` `Responsive Design` `Software Project Management` `Digital Accessibility` `SEO` `Data Science` `AI Prompting` `Internet Fundamentals` `TCP/IP` `DNS`
+• Tech Stack:                         
+`Swift` `JavaScript` `Node.js` `React` `HTML5` `CSS3` `Python` `C` `Figma` `Git` `GitHub` `Visual Studio Code`
 
-• 💬 Languages:                
+![Programming](https://skillicons.dev/icons?i=swift,javascript,nodejs,react,html,css,py,c,figma,git,github,vscode&theme=light&perline=15)
+
+• Knowledge:                    
+`Programming Logic` `UX/UI` `Web Design` `Design Thinking` `Responsive Design` `Software Project Management` `Digital Accessibility` `SEO` `Data Science` `AI Prompting` `Internet Fundamentals` `TCP/IP` `DNS`
+
+• Languages:                
 `Portuguese (Native)` `Advanced English (B2 | Cambridge)`
-
----
-
-• Programming:                         
-`Swift` `JavaScript` `Node.js` `React` `HTML5` `CSS3` `Python` `C` `Git` `GitHub` `Visual Studio Code`
-
-![Programming](https://skillicons.dev/icons?i=swift,javascript,nodejs,react,html,css,py,c,git,github,vscode&theme=light&perline=15)
-
-• Design:                              
-`Web Design` `UX/UI` `Figma` `Canva`
-
-![Design](https://skillicons.dev/icons?i=figma&theme=light&perline=4)
