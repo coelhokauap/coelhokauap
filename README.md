@@ -29,4 +29,6 @@ I'm `Kauã`, an `19-year-old` `developer` from `Brazil`. I enjoy exploring how t
 • Technologies                         
 `Swift` `JavaScript` `Node.js` `React` `HTML5` `CSS3` `Python` `Figma` `Git` `GitHub` `Visual Studio Code`
 
+---
+
 ![Programming](https://skillicons.dev/icons?i=swift,javascript,nodejs,react,html,css,py,figma,git,github,vscode&theme=light&perline=15)
