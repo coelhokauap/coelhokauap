@@ -21,10 +21,10 @@ I'm `Kauã`, an `19-year-old` `developer` from `Brazil`. I enjoy exploring how t
 ---
 
 • Knowledge                    
-`Programming Logic` `UX/UI` `Web Design` `Design Thinking` `Responsive Design` `Software Project Management` `Digital Accessibility` `SEO` `Data Science` `AI Prompting` `Internet Fundamentals` `TCP/IP` `DNS`
+`Programming Logic` `UX/UI` `Web Design` `Design Thinking` `Responsive Design` `Software Project Management` `Digital Accessibility`
 
 • Languages                
-`Portuguese (Native)` `Advanced English (B2 | Cambridge)`
+`Portuguese — Native` `English — B2 Cambridge`
 
 • Technologies                         
 `Swift` `JavaScript` `Node.js` `React` `HTML5` `CSS3` `Python` `Figma` `Git` `GitHub` `Visual Studio Code`
